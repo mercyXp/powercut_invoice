@@ -11,30 +11,35 @@ const config: Config = {
     extend: {
       colors: {
         navy: {
-          DEFAULT: "#101D35",
-          dark: "#172642",
+          DEFAULT: "#0B0B0D",
+          dark: "#141418",
+        },
+        midnight: {
+          DEFAULT: "#0B0B0D",
+          surface: "#141418",
         },
         brand: {
           blue: "#2563EB",
-          orange: "#F97316",
+          orange: "#FF7900",
         },
         surface: {
-          bg: "#F8FAFC",
+          bg: "#F4F4F5",
           card: "#FFFFFF",
-          border: "#E2E8F0",
+          border: "#E4E4E7",
         },
         ink: {
-          DEFAULT: "#172033",
-          muted: "#64748B",
+          DEFAULT: "#0B0B0D",
+          muted: "#71717A",
         },
         status: {
           success: "#16A34A",
           warning: "#F59E0B",
           danger: "#DC2626",
+          info: "#2563EB",
         },
       },
       fontFamily: {
-        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        sans: ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
         mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "monospace"],
       },
     },
