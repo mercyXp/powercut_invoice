@@ -13,6 +13,37 @@
     background-color: #0B0B0D;
     color: #FFFFFF;
   }
+
+  .dark select {
+    background-color: #0B0B0D;
+    border-color: #27272A;
+    color: #FFFFFF;
+  }
+
+  .dark table tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.04);
+  }
+}
+
+.dark .text-navy,
+.dark .text-ink {
+  color: #FFFFFF;
+}
+
+.dark .text-ink-muted {
+  color: #A1A1AA;
+}
+
+.dark .bg-surface-bg {
+  background-color: #18181B;
+}
+
+.dark .bg-white {
+  background-color: #141418;
+}
+
+.dark .border-surface-border {
+  border-color: #27272A;
 }
 
 .tabular-nums {

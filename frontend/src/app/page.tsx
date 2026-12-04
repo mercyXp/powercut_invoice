@@ -139,7 +139,7 @@ export default function LandingPage() {
               </div>
 
               {/* Basic Phone USSD Preview */}
-              <div className="rounded-xl bg-slate-950 border border-slate-700 p-4 font-mono text-xs text-emerald-300 space-y-1.5">
+              <div className="rounded-xl bg-zinc-950 border border-zinc-800 p-4 font-mono text-xs text-emerald-300 space-y-1.5">
                 <div className="flex justify-between text-[10px] text-slate-400 border-b border-slate-800 pb-1.5">
                   <span>USSD *384*724# (SIMULATED)</span>
                   <span>BAT 78% | 2G</span>
@@ -369,8 +369,8 @@ export default function LandingPage() {
 
         {/* 8 & 9 Benefits */}
         <div className="grid md:grid-cols-2 gap-8">
-          <div className="rounded-xl border border-surface-border bg-navy text-white p-6">
-            <div className="flex items-center gap-2 text-brand-orange text-xs font-bold uppercase tracking-wider">
+          <div className="rounded-xl border border-zinc-800 bg-[#0B0B0D] text-white p-6">
+            <div className="flex items-center gap-2 text-[#FF7900] text-xs font-bold uppercase tracking-wider">
               <FileCheck2 className="h-4 w-4" />
               Benefits for Small Businesses
             </div>
@@ -433,7 +433,7 @@ export default function LandingPage() {
       </section>
 
       {/* 11. Footer */}
-      <footer className="bg-navy text-slate-300 py-10 border-t border-slate-800">
+      <footer className="bg-[#0B0B0D] text-zinc-300 py-10 border-t border-zinc-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div>
             <PowerCutLogo variant="light" />

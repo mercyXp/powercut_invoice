@@ -213,8 +213,8 @@ export default function BusinessOverviewPage() {
                   type="monotone"
                   dataKey="value"
                   name="Value (ZMW)"
-                  stroke="#2563EB"
-                  fill="#DBEAFE"
+                  stroke="#FF7900"
+                  fill="#FFEDD5"
                   strokeWidth={2}
                 />
               </AreaChart>
@@ -234,7 +234,7 @@ export default function BusinessOverviewPage() {
                 <XAxis dataKey="date" tick={{ fontSize: 11, fill: "#64748B" }} />
                 <YAxis allowDecimals={false} tick={{ fontSize: 11, fill: "#64748B" }} />
                 <Tooltip />
-                <Bar dataKey="count" name="Invoices" fill="#101D35" radius={[4, 4, 0, 0]} />
+                <Bar dataKey="count" name="Invoices" fill="#0B0B0D" radius={[4, 4, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
@@ -284,7 +284,7 @@ export default function BusinessOverviewPage() {
                 <XAxis type="number" allowDecimals={false} tick={{ fontSize: 11, fill: "#64748B" }} />
                 <YAxis type="category" dataKey="channel" tick={{ fontSize: 12, fill: "#172033" }} />
                 <Tooltip />
-                <Bar dataKey="count" name="Invoice Count" fill="#F97316" radius={[0, 4, 4, 0]} />
+                <Bar dataKey="count" name="Invoice Count" fill="#FF7900" radius={[0, 4, 4, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </CardContent>
