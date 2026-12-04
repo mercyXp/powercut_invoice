@@ -127,9 +127,10 @@ export function AppShell({
         ) : (
           <Link
             href={mode === "admin" ? "/admin" : "/dashboard"}
-            className="mx-auto font-black text-[#FF7900] text-lg"
+            className="mx-auto flex items-center justify-center"
+            title="PowerCut Invoice"
           >
-            PC
+            <img src="/logo.png" alt="PowerCut Invoice" className="h-8 w-8 object-contain" />
           </Link>
         )}
         <button

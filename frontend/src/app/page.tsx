@@ -85,12 +85,19 @@ export default function LandingPage() {
               <ZapOff className="h-3.5 w-3.5 text-[#FF7900]" />
               Built for Zambian SME Continuity During Load-Shedding
             </div>
-            <div className="space-y-1">
-              <div className="text-4xl sm:text-5xl font-black tracking-tight leading-none text-white">
-                Power<span className="text-[#FF7900]">Cut</span>
-              </div>
-              <div className="text-sm font-bold tracking-[0.35em] text-zinc-400 uppercase pb-2">
-                INVOICE
+            <div className="flex items-center gap-4 pb-1">
+              <img
+                src="/logo.png"
+                alt="PowerCut Invoice shield logo"
+                className="h-20 w-20 object-contain shrink-0"
+              />
+              <div className="space-y-1">
+                <div className="text-4xl sm:text-5xl font-black tracking-tight leading-none text-white">
+                  Power<span className="text-[#FF7900]">Cut</span>
+                </div>
+                <div className="text-sm font-bold tracking-[0.35em] text-zinc-400 uppercase">
+                  INVOICE
+                </div>
               </div>
             </div>
             <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-[1.12]">

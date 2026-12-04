@@ -67,7 +67,7 @@ export default function LoginPage() {
       <div className="max-w-md w-full mx-auto space-y-6">
         <div className="flex justify-center">
           <Link href="/">
-            <PowerCutLogo variant="dark" />
+            <PowerCutLogo variant="dark" size="lg" />
           </Link>
         </div>
 
