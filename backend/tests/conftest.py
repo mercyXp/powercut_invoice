@@ -12,8 +12,13 @@ from sqlalchemy import create_engine, text
 from sqlalchemy.orm import Session, sessionmaker
 
 # Ensure test environment variables before importing app
-os.environ.setdefault("JWT_SECRET_KEY", "pytest-powercut-invoice-secret-key-32-chars-min")
-os.environ.setdefault("ENABLE_BACKGROUND_WORKER", "false")
+os.environ["JWT_SECRET_KEY"] = "pytest-powercut-invoice-secret-key-32-chars-min"
+os.environ["ENABLE_BACKGROUND_WORKER"] = "false"
+os.environ.setdefault("DATABASE_URL", "postgresql+psycopg://postgres@127.0.0.1:5432/powercut_test")
+if os.environ.get("TEST_DATABASE_URL"):
+    os.environ["DATABASE_URL"] = os.environ["TEST_DATABASE_URL"]
+else:
+    os.environ["DATABASE_URL"] = "postgresql+psycopg://postgres@127.0.0.1:5432/powercut_test"
 
 from alembic import command
 from alembic.config import Config
