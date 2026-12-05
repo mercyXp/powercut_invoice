@@ -2,6 +2,97 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --pc-black: 11 11 13;
+  --pc-white: 255 255 255;
+  --pc-orange: 255 106 0;
+  --pc-orange-hover: 232 90 0;
+  --pc-orange-ink: 164 52 0;
+  --pc-orange-soft: 255 236 220;
+  --pc-yellow: 255 213 74;
+  --pc-yellow-soft: 255 244 204;
+  --pc-yellow-deep: 214 154 0;
+  --pc-muted: 74 69 64;
+  --pc-on-dark-muted: 220 214 206;
+  --pc-line: 232 226 216;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@keyframes pc-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0);
+  }
+}
+
+@keyframes pc-rise {
+  from {
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes pc-parallax {
+  from {
+    transform: translate3d(0, 26px, 0);
+  }
+  to {
+    transform: translate3d(0, -22px, 0);
+  }
+}
+
+.pc-float {
+  animation: pc-float 6.5s ease-in-out infinite;
+}
+
+.pc-rise {
+  animation: pc-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .pc-parallax {
+      animation: pc-parallax linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pc-float,
+  .pc-rise,
+  .pc-parallax {
+    animation: none;
+  }
+}
+
+.pc-landing ::selection {
+  background: rgb(var(--pc-yellow));
+  color: rgb(var(--pc-black));
+}
+
 @layer base {
   body {
     background-color: #F4F4F5;
